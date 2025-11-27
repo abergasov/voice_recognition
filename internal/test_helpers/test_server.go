@@ -4,10 +4,10 @@ import (
 	"bytes"
 	"encoding/json"
 	"fmt"
-	"go_project_template/internal/logger"
-	"go_project_template/internal/routes"
 	"net/http"
 	"testing"
+	"voice_recognition/internal/logger"
+	"voice_recognition/internal/routes"
 
 	"github.com/stretchr/testify/require"
 )

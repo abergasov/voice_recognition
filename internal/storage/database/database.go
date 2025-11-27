@@ -4,9 +4,9 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"go_project_template/internal/config"
-	"go_project_template/internal/logger"
 	"time"
+	"voice_recognition/internal/config"
+	"voice_recognition/internal/logger"
 
 	"github.com/golang-migrate/migrate/v4"
 	"github.com/golang-migrate/migrate/v4/database/postgres"

@@ -1,8 +1,8 @@
 package routes_test
 
 import (
-	testhelpers "go_project_template/internal/test_helpers"
 	"testing"
+	testhelpers "voice_recognition/internal/test_helpers"
 )
 
 func TestCheckPing(t *testing.T) {

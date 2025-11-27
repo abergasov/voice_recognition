@@ -4,15 +4,15 @@ import (
 	"context"
 	"flag"
 	"fmt"
-	"go_project_template/internal/config"
-	"go_project_template/internal/logger"
-	"go_project_template/internal/repository"
-	"go_project_template/internal/routes"
-	samplerService "go_project_template/internal/service/sampler"
-	"go_project_template/internal/storage/database"
 	"os"
 	"os/signal"
 	"syscall"
+	"voice_recognition/internal/config"
+	"voice_recognition/internal/logger"
+	"voice_recognition/internal/repository"
+	"voice_recognition/internal/routes"
+	samplerService "voice_recognition/internal/service/sampler"
+	"voice_recognition/internal/storage/database"
 )
 
 var (

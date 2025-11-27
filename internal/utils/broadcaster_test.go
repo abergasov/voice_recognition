@@ -1,10 +1,10 @@
 package utils_test
 
 import (
-	"go_project_template/internal/utils"
 	"sync"
 	"testing"
 	"time"
+	"voice_recognition/internal/utils"
 
 	"github.com/stretchr/testify/require"
 )

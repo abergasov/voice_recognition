@@ -3,10 +3,10 @@ package utils_test
 import (
 	"context"
 	"fmt"
-	"go_project_template/internal/utils"
 	"sync/atomic"
 	"testing"
 	"time"
+	"voice_recognition/internal/utils"
 
 	"github.com/ethereum/go-ethereum/common"
 	"github.com/google/uuid"

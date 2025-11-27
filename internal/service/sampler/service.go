@@ -2,8 +2,8 @@ package sampler
 
 import (
 	"context"
-	"go_project_template/internal/logger"
-	"go_project_template/internal/repository"
+	"voice_recognition/internal/logger"
+	"voice_recognition/internal/repository"
 )
 
 type Service struct {

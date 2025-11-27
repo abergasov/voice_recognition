@@ -1,11 +1,12 @@
 package utils_test
 
 import (
-	"github.com/stretchr/testify/require"
-	"go_project_template/internal/utils"
 	"sort"
 	"strings"
 	"testing"
+	"voice_recognition/internal/utils"
+
+	"github.com/stretchr/testify/require"
 )
 
 func TestMaps(t *testing.T) {
